@@ -1,6 +1,6 @@
 {
   "schema": "cac.plan_publication/2",
-  "mis_a_jour_le": "2026-11-29T07:31:56+01:00",
+  "mis_a_jour_le": "2026-11-29T13:06:00+01:00",
   "entrees": [
     {
       "id": "carrousel-20622081",
@@ -396,7 +396,7 @@
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__6_technique.jpg",
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__7_cta.jpg"
       ],
-      "legende": "🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 23'900\n2017 · 145'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz",
+      "legende": "📉 Baisse de prix\n🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 21'900 au lieu de CHF 23'900\n2017 · 152'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz",
       "media": {
         "facebook": "106433960005560_1699821258816775",
         "instagram": "18639109147039660"
@@ -415,8 +415,8 @@
       "diapos": [],
       "video": "https://sdicrosta-gifhub.github.io/cac-apercu/img/REEL_20096946__reel_20096946.mp4",
       "video_fb": "https://sdicrosta-gifhub.github.io/cac-apercu/img/REEL_20096946__reel_20096946_sans_musique.mp4",
-      "legende_fb": "🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 23'900\n2017 · 145'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz",
-      "legende": "🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 23'900\n2017 · 145'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz",
+      "legende_fb": "📉 Baisse de prix\n🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 21'900 au lieu de CHF 23'900\n2017 · 152'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz",
+      "legende": "📉 Baisse de prix\n🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 21'900 au lieu de CHF 23'900\n2017 · 152'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz",
       "media": {
         "instagram": "18013466996972431"
       }
@@ -1068,14 +1068,15 @@
       "id": "baisse-20096946-21900",
       "type": "carrousel",
       "titre": "Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic",
-      "statut": "bloque_prix",
+      "statut": "prevu",
+      "quand": "2026-11-30T09:00:00+01:00",
       "prix_chf": 21900,
       "ancien_prix_chf": 23900,
       "variante": "baisse_de_prix",
       "rang": 2,
       "categorie": "car",
       "detecte_le": "2026-11-24T07:30:00+01:00",
-      "pourquoi": "Prix augmenté sur AutoScout24 : le visuel doit être régénéré au bon prix avant de partir.",
+      "pourquoi": "Baisse de prix détectée le 24.11 : la voiture passe devant la file (priorité baisse) et part 30.11 à 09:00.",
       "vignette": "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__1_hero.jpg",
       "diapos": [
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__1_hero.jpg",
@@ -1086,7 +1087,7 @@
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__6_technique.jpg",
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__7_cta.jpg"
       ],
-      "legende": "🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 23'900\n2017 · 145'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz"
+      "legende": "📉 Baisse de prix\n🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 21'900 au lieu de CHF 23'900\n2017 · 152'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz"
     },
     {
       "id": "baisse-20918676-15900",
