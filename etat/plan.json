@@ -1,6 +1,6 @@
 {
   "schema": "cac.plan_publication/2",
-  "mis_a_jour_le": "2026-11-29T13:06:00+01:00",
+  "mis_a_jour_le": "2026-11-30T09:00:55+01:00",
   "entrees": [
     {
       "id": "carrousel-20622081",
@@ -1068,15 +1068,16 @@
       "id": "baisse-20096946-21900",
       "type": "carrousel",
       "titre": "Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic",
-      "statut": "prevu",
+      "statut": "publie",
       "quand": "2026-11-30T09:00:00+01:00",
+      "publie_le": "2026-11-30T09:00:44+01:00",
       "prix_chf": 21900,
       "ancien_prix_chf": 23900,
       "variante": "baisse_de_prix",
       "rang": 2,
       "categorie": "car",
       "detecte_le": "2026-11-24T07:30:00+01:00",
-      "pourquoi": "Baisse de prix détectée le 24.11 : la voiture passe devant la file (priorité baisse) et part 30.11 à 09:00.",
+      "pourquoi": "Publié 30.11 à 09:00 — date figée, le journal fait foi.",
       "vignette": "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__1_hero.jpg",
       "diapos": [
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__1_hero.jpg",
@@ -1087,7 +1088,11 @@
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__6_technique.jpg",
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/20096946_MERCEDES_BENZ_GLC_350_e_AMG_Line_4__7_cta.jpg"
       ],
-      "legende": "📉 Baisse de prix\n🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 21'900 au lieu de CHF 23'900\n2017 · 152'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz"
+      "legende": "📉 Baisse de prix\n🚗 Mercedes-Benz GLC 350 e AMG Line 4Matic 7G-Tronic — CHF 21'900 au lieu de CHF 23'900\n2017 · 152'000 km · Hybride rechargeable · Automatique\n\nVoiture en super état - Expertisée du jour - Garantie 12 mois - 2 Jeux de roues - Câbles chargeurs inclus\n\n👉 Essai sur rendez-vous · 021 731 38 70\nChemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #occasion #garage #cheseaux #lausanne #mercedesbenz",
+      "media": {
+        "facebook": "106433960005560_1767153355416898",
+        "instagram": "18121933262021557"
+      }
     },
     {
       "id": "baisse-20918676-15900",
