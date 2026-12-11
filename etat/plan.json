@@ -1,6 +1,6 @@
 {
   "schema": "cac.plan_publication/2",
-  "mis_a_jour_le": "2026-12-11T19:06:29+01:00",
+  "mis_a_jour_le": "2026-12-11T19:08:21+01:00",
   "entrees": [
     {
       "id": "carrousel-20622081",
@@ -1177,9 +1177,8 @@
       "id": "remplissage-20261211-1904",
       "type": "remplissage",
       "titre": "Vous cherchez un SUV ?",
-      "statut": "prevu",
-      "quand": "2026-12-11T18:00:00+01:00",
-      "pourquoi": "Créneau libre (lundi 09:00 / vendredi 18:00) : aucune voiture n'attend, la chaîne publie 11.12 à 18:00 un carrousel fait avec les annonces du jour ou un service du garage. Une voiture qui arrive passe devant.",
+      "statut": "annule",
+      "pourquoi": "Annulé : le créneau a été rendu aux voitures.",
       "vignette": "https://sdicrosta-gifhub.github.io/cac-apercu/img/THEME_suv__1_couverture.jpg",
       "diapos": [
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/THEME_suv__1_couverture.jpg",
