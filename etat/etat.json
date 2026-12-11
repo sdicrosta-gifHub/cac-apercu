@@ -1,6 +1,6 @@
 {
   "publication": {
-    "horodatage": "2026-12-11T18:00:00+01:00",
+    "horodatage": "2026-12-11T19:00:00+01:00",
     "code_sortie": 0
   },
   "prix": {
@@ -8,8 +8,8 @@
     "code_sortie": 0
   },
   "jeton": {
-    "horodatage": "2026-12-11T08:05:00.462794+00:00",
-    "code_sortie": 2
+    "horodatage": "2026-12-11T17:11:04.706723+00:00",
+    "code_sortie": 0
   },
   "attention": {
     "david": false,
