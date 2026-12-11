@@ -1,7 +1,7 @@
 {
   "publication": {
-    "horodatage": "2026-12-11T19:06:43+01:00",
-    "code_sortie": 3
+    "horodatage": "2026-12-11T19:29:31+01:00",
+    "code_sortie": 0
   },
   "prix": {
     "horodatage": "2026-12-11T19:29:15+01:00",
@@ -13,7 +13,7 @@
   },
   "attention": {
     "david": false,
-    "stefano": true,
+    "stefano": false,
     "mercredi": null,
     "echeance": null
   }
