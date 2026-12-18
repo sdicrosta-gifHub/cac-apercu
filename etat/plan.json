@@ -1,6 +1,6 @@
 {
   "schema": "cac.plan_publication/2",
-  "mis_a_jour_le": "2026-12-17T07:30:54+01:00",
+  "mis_a_jour_le": "2026-12-18T18:00:58+01:00",
   "entrees": [
     {
       "id": "carrousel-20622081",
@@ -1219,9 +1219,10 @@
       "id": "remplissage-20261217-0730",
       "type": "remplissage",
       "titre": "L'atelier Cars and Cars",
-      "statut": "prevu",
+      "statut": "publie",
       "quand": "2026-12-18T18:00:00+01:00",
-      "pourquoi": "Créneau libre (lundi 09:00 / vendredi 18:00) : aucune voiture n'attend, la chaîne publie 18.12 à 18:00 un carrousel fait avec les annonces du jour ou un service du garage. Une voiture qui arrive passe devant.",
+      "publie_le": "2026-12-18T18:00:43+01:00",
+      "pourquoi": "Publié 18.12 à 18:00 — date figée, le journal fait foi.",
       "vignette": "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_atelier__1_couverture.jpg",
       "diapos": [
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_atelier__1_couverture.jpg",
@@ -1231,7 +1232,11 @@
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_atelier__5_service.jpg",
         "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_atelier__6_fin.jpg"
       ],
-      "legende": "🔧 On ne fait pas que vendre des voitures.\n\nL'atelier Cars and Cars entretient et répare la vôtre, toutes marques :\n• Entretien & service : vidange, filtres, freins, amortisseurs, climatisation\n• Réparations mécaniques : moteur, transmission, échappement, suspensions\n• Diagnostic électronique, avec un rapport clair avant toute intervention\n• Préparation au contrôle technique\n\n📞 021 731 38 70 · Chemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #garage #atelier #entretien #mecanique #cheseaux #lausanne"
+      "legende": "🔧 On ne fait pas que vendre des voitures.\n\nL'atelier Cars and Cars entretient et répare la vôtre, toutes marques :\n• Entretien & service : vidange, filtres, freins, amortisseurs, climatisation\n• Réparations mécaniques : moteur, transmission, échappement, suspensions\n• Diagnostic électronique, avec un rapport clair avant toute intervention\n• Préparation au contrôle technique\n\n📞 021 731 38 70 · Chemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #garage #atelier #entretien #mecanique #cheseaux #lausanne",
+      "media": {
+        "facebook": "106433960005560_1790126226452944",
+        "instagram": "18111133850324751"
+      }
     }
   ]
 }
