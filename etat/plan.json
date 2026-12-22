@@ -1,6 +1,6 @@
 {
   "schema": "cac.plan_publication/2",
-  "mis_a_jour_le": "2026-12-21T09:01:02+01:00",
+  "mis_a_jour_le": "2026-12-22T07:38:52+01:00",
   "entrees": [
     {
       "id": "carrousel-20622081",
@@ -1260,6 +1260,29 @@
         "facebook": "106433960005560_1793088082823425",
         "instagram": "18292805170291030"
       }
+    },
+    {
+      "id": "carrousel-21096265",
+      "type": "carrousel",
+      "titre": "VOLVO V50 2.0D Kinetic Powershift",
+      "statut": "en_attente_visuels",
+      "prix_chf": 4900,
+      "variante": "normale",
+      "rang": 21,
+      "categorie": "car",
+      "detecte_le": "2026-12-22T07:30:00+01:00",
+      "pourquoi": "Visuels pas encore prêts.",
+      "diapos": []
+    },
+    {
+      "id": "reel-21096265",
+      "type": "reel",
+      "titre": "VOLVO V50 2.0D Kinetic Powershift",
+      "statut": "en_attente_visuels",
+      "prix_chf": 4900,
+      "detecte_le": "2026-12-22T07:30:00+01:00",
+      "pourquoi": "Visuels pas encore prêts.",
+      "diapos": []
     }
   ]
 }
