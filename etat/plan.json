@@ -1,6 +1,6 @@
 {
   "schema": "cac.plan_publication/2",
-  "mis_a_jour_le": "2026-12-25T18:00:57+01:00",
+  "mis_a_jour_le": "2026-12-27T07:30:51+01:00",
   "entrees": [
     {
       "id": "carrousel-20622081",
@@ -1307,6 +1307,24 @@
         "facebook": "106433960005560_1798279172304316",
         "instagram": "18176831104516772"
       }
+    },
+    {
+      "id": "remplissage-20261227-0730",
+      "type": "remplissage",
+      "titre": "Le service pneus",
+      "statut": "prevu",
+      "quand": "2026-12-28T09:00:00+01:00",
+      "pourquoi": "Créneau libre (lundi 09:00 / vendredi 18:00) : aucune voiture n'attend, la chaîne publie 28.12 à 09:00 un carrousel fait avec les annonces du jour ou un service du garage. Une voiture qui arrive passe devant.",
+      "vignette": "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_pneus__1_couverture.jpg",
+      "diapos": [
+        "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_pneus__1_couverture.jpg",
+        "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_pneus__2_service.jpg",
+        "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_pneus__3_service.jpg",
+        "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_pneus__4_service.jpg",
+        "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_pneus__5_service.jpg",
+        "https://sdicrosta-gifhub.github.io/cac-apercu/img/SERVICE_pneus__6_fin.jpg"
+      ],
+      "legende": "🛞 Vos pneus, on s'en occupe.\n\n• Changement de 4 pneus sur jantes, équilibrage compris : CHF 120.– HT jusqu'à 17\", CHF 160.– HT dès 18\"\n• Échange de 4 roues complètes : CHF 60.– HT\n• Gardiennage de vos pneus ou roues : CHF 50.– HT par saison\n• Réparation professionnelle d'un pneu crevé : CHF 80.–\n\n📅 Réservation en ligne sur carsandcars.ch (rubrique « Réservez en ligne »), paiement sur place.\n📞 021 731 38 70 · Chemin de Mon-Repos 1, 1033 Cheseaux-sur-Lausanne\n\n#carsandcars #pneus #pneushiver #garage #cheseaux #lausanne"
     }
   ]
 }
